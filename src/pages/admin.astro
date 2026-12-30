@@ -1,0 +1,27 @@
+---
+import Dashboard from '../Dashboard.svelte'
+import '../style.css'
+import '../admin.css'
+---
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Panel administrativo · Canva Gym Box</title>
+<link rel="icon" href="/marca.svg" />
+</head>
+<body class="admin">
+<header>
+ <div class="shell adminbar">
+  <a class="brand" href="/"><img src="/marca.svg" alt="" width="46" height="46"/><span>CANVA<small>GYM BOX</small></span></a>
+  <span class="owner">Panel administrativo</span>
+  <span class="demo">Demo</span>
+  <a class="btn site" href="/" target="_blank" rel="noopener">Ver mi web <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+ </div>
+</header>
+<main class="shell"><Dashboard client:load /></main>
+<script is:inline>if(location.protocol==="file:")document.querySelectorAll(".adminbar a").forEach(a=>a.href="./Canva-Gym-Box.html")</script></body>
+</html>
+

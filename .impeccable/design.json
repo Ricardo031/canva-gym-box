@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-24T17:58:33.301Z",
+  "title": "Design System: Canva Gym Box",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#0A1628",
+        "tonalRamp": [
+          "oklch(15% 0.012 263)",
+          "oklch(26% 0.021 263)",
+          "oklch(38% 0.030 263)",
+          "oklch(49% 0.039 263)",
+          "oklch(60% 0.040 263)",
+          "oklch(72% 0.028 263)",
+          "oklch(84% 0.016 263)",
+          "oklch(95% 0.005 263)"
+        ]
+      },
+      "box": {
+        "role": "secondary",
+        "displayName": "Cobalto",
+        "canonical": "#0D3B9E",
+        "tonalRamp": [
+          "oklch(15% 0.060 263)",
+          "oklch(26% 0.104 263)",
+          "oklch(38% 0.152 263)",
+          "oklch(49% 0.196 263)",
+          "oklch(60% 0.200 263)",
+          "oklch(72% 0.140 263)",
+          "oklch(84% 0.080 263)",
+          "oklch(95% 0.025 263)"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Azul de acción",
+        "canonical": "#1D63FF",
+        "tonalRamp": [
+          "oklch(15% 0.066 263)",
+          "oklch(26% 0.114 263)",
+          "oklch(38% 0.167 263)",
+          "oklch(49% 0.216 263)",
+          "oklch(60% 0.220 263)",
+          "oklch(72% 0.154 263)",
+          "oklch(84% 0.088 263)",
+          "oklch(95% 0.028 263)"
+        ]
+      },
+      "ice": {
+        "role": "neutral",
+        "displayName": "Hielo",
+        "canonical": "#E6EEFF",
+        "tonalRamp": [
+          "oklch(15% 0.007 263)",
+          "oklch(26% 0.013 263)",
+          "oklch(38% 0.019 263)",
+          "oklch(49% 0.025 263)",
+          "oklch(60% 0.025 263)",
+          "oklch(72% 0.017 263)",
+          "oklch(84% 0.010 263)",
+          "oklch(95% 0.003 263)"
+        ]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Acero",
+        "canonical": "#CBD5E1",
+        "tonalRamp": [
+          "oklch(15% 0.006 263)",
+          "oklch(26% 0.010 263)",
+          "oklch(38% 0.015 263)",
+          "oklch(49% 0.020 263)",
+          "oklch(60% 0.020 263)",
+          "oklch(72% 0.014 263)",
+          "oklch(84% 0.008 263)",
+          "oklch(95% 0.003 263)"
+        ]
+      },
+      "concrete": {
+        "role": "neutral",
+        "displayName": "Hormigón",
+        "canonical": "#F3F6FA",
+        "tonalRamp": [
+          "oklch(15% 0.002 263)",
+          "oklch(26% 0.004 263)",
+          "oklch(38% 0.006 263)",
+          "oklch(49% 0.008 263)",
+          "oklch(60% 0.008 263)",
+          "oklch(72% 0.006 263)",
+          "oklch(84% 0.003 263)",
+          "oklch(95% 0.001 263)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 263)",
+          "oklch(26% 0.000 263)",
+          "oklch(38% 0.000 263)",
+          "oklch(49% 0.000 263)",
+          "oklch(60% 0.000 263)",
+          "oklch(72% 0.000 263)",
+          "oklch(84% 0.000 263)",
+          "oklch(95% 0.000 263)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Cartel",
+        "purpose": "Titular de portada"
+      },
+      "headline": {
+        "displayName": "Título",
+        "purpose": "Secciones"
+      },
+      "body": {
+        "displayName": "Descripción",
+        "purpose": "Texto de oferta"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "control",
+        "value": ".17s cubic-bezier(.2,0,0,1)",
+        "purpose": "Desplazamiento de botones"
+      },
+      {
+        "name": "progress",
+        "value": ".18s cubic-bezier(.2,0,0,1)",
+        "purpose": "Ancho del progreso"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1050px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "550px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Continuar",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Avanza un paso.",
+      "html": "<button class=\"ds-btn ds-primary\">Continuar</button>",
+      "css": ".ds-btn{cursor:pointer;border:1px solid transparent;border-radius:5px;padding:9px 16px;min-height:46px;font:800 20px/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;letter-spacing:-.02em;background:transparent;color:var(--color-ink,#0A1628);transition:transform .17s cubic-bezier(.2,0,0,1),border-color .17s,background .17s}.ds-btn:not(:disabled):hover,.ds-btn:active{transform:translateY(-2px);border-color:var(--color-box,#0D3B9E);color:var(--color-box,#0D3B9E)}.ds-btn[aria-pressed=true],.ds-btn.ds-primary{background:var(--color-action,#1D63FF);color:white}.ds-btn:is(.ds-primary,[aria-pressed=true]):not(:disabled):is(:hover,:active){background:var(--color-box,#0D3B9E);color:white}.ds-btn.ds-btn:disabled{background:var(--color-steel,#CBD5E1);color:#39475b;cursor:not-allowed}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    },
+    {
+      "name": "Volver",
+      "kind": "button",
+      "refersTo": "button-back",
+      "description": "Regresa al paso anterior.",
+      "html": "<button class=\"ds-btn\">Volver</button>",
+      "css": ".ds-btn{cursor:pointer;border:1px solid transparent;border-radius:5px;padding:9px 16px;min-height:46px;font:800 20px/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;letter-spacing:-.02em;background:transparent;color:var(--color-ink,#0A1628);transition:transform .17s cubic-bezier(.2,0,0,1),border-color .17s,background .17s}.ds-btn:not(:disabled):hover,.ds-btn:active{transform:translateY(-2px);border-color:var(--color-box,#0D3B9E);color:var(--color-box,#0D3B9E)}.ds-btn[aria-pressed=true],.ds-btn.ds-primary{background:var(--color-action,#1D63FF);color:white}.ds-btn:is(.ds-primary,[aria-pressed=true]):not(:disabled):is(:hover,:active){background:var(--color-box,#0D3B9E);color:white}.ds-btn.ds-btn:disabled{background:var(--color-steel,#CBD5E1);color:#39475b;cursor:not-allowed}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    },
+    {
+      "name": "Frecuencia",
+      "kind": "custom",
+      "refersTo": "cycles",
+      "description": "Compara ciclos de pago.",
+      "html": "<div class=\"ds-group\" role=\"group\" aria-label=\"Frecuencia de pago\"><button class=\"ds-btn\" aria-pressed=\"false\">Quincenal</button><button class=\"ds-btn\" aria-pressed=\"true\">Mensual</button><button class=\"ds-btn\" aria-pressed=\"false\">Trimestral</button><button class=\"ds-btn\" aria-pressed=\"false\">Anual</button></div>",
+      "css": ".ds-btn{cursor:pointer;border:1px solid transparent;border-radius:5px;padding:9px 16px;min-height:46px;font:800 20px/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;letter-spacing:-.02em;background:transparent;color:var(--color-ink,#0A1628);transition:transform .17s cubic-bezier(.2,0,0,1),border-color .17s,background .17s}.ds-btn:not(:disabled):hover,.ds-btn:active{transform:translateY(-2px);border-color:var(--color-box,#0D3B9E);color:var(--color-box,#0D3B9E)}.ds-btn[aria-pressed=true],.ds-btn.ds-primary{background:var(--color-action,#1D63FF);color:white}.ds-btn:is(.ds-primary,[aria-pressed=true]):not(:disabled):is(:hover,:active){background:var(--color-box,#0D3B9E);color:white}.ds-btn.ds-btn:disabled{background:var(--color-steel,#CBD5E1);color:#39475b;cursor:not-allowed}.ds-group{display:flex;border:1.5px solid var(--color-ink,#0A1628);border-radius:5px}.ds-group .ds-btn{padding-inline:4px;font-size:clamp(15px,4.3vw,19px);flex:1;border-radius:3px}.ds-btn+.ds-btn{border-left-color:var(--color-steel,#CBD5E1)}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    },
+    {
+      "name": "Datos",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Identifica al participante.",
+      "html": "<label class=\"ds-field\">Nombre completo<input class=\"ds-input\" maxlength=\"70\"></label>",
+      "css": ".ds-field{font:15px Inter,sans-serif;color:var(--color-ink,#0A1628)}.ds-input{display:block;width:100%;margin-top:4px;box-sizing:border-box;background:white;border:1px solid var(--color-steel,#CBD5E1);border-radius:5px;padding:9px;min-height:44px;font:600 15px Inter,sans-serif}.ds-input[aria-invalid=true]{outline:2px solid var(--color-box,#0D3B9E)}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    },
+    {
+      "name": "Secciones",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Indica la sección actual.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#inicio\" aria-current=\"location\">Inicio</a><a href=\"#planes\">Planes</a></nav>",
+      "css": ".ds-nav{display:flex;gap:4vw;font:800 clamp(18px,1.65vw,26px)/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;background:white;letter-spacing:-.02em}.ds-nav a{text-decoration:none;color:var(--color-ink,#0A1628);padding:12px 0;border-bottom:4px solid transparent}.ds-nav a:is(:hover,:active,[aria-current]){border-color:var(--color-action,#1D63FF)}.ds-nav a:hover{color:var(--color-box,#0D3B9E)}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    },
+    {
+      "name": "Progreso",
+      "kind": "custom",
+      "refersTo": "progress",
+      "description": "Representa dos de cuatro pasos.",
+      "html": "<div class=\"ds-track\"><div class=\"ds-progress\"></div></div>",
+      "css": ".ds-track{height:6px;background:var(--color-ice,#E6EEFF)}.ds-progress{height:100%;width:50%;background:var(--color-action,#1D63FF);transition:width .18s cubic-bezier(.2,0,0,1)}:focus-visible{outline:3px solid var(--color-box,#0D3B9E);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-btn,.ds-progress{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El box a la luz de la mañana",
+    "overview": "La fotografía abierta y el fondo blanco dejan ver el entrenamiento en grupo. La rotulación condensada da al titular la escala de un cartel deportivo.\n\nLa retícula alinea el precio, los ciclos y los horarios para facilitar la comparación desde el móvil.",
+    "keyCharacteristics": [
+      "Titulares en mayúsculas y cifras tabulares.",
+      "Siluetas blancas sobre cobalto."
+    ],
+    "rules": [],
+    "dos": [
+      "Do conservar el foco visible de 3 px con separación de 3 px.",
+      "Do respetar la preferencia de movimiento reducido al desactivar las transiciones."
+    ],
+    "donts": [
+      "Don't añadir sombras decorativas a los bloques de la retícula."
+    ]
+  }
+}

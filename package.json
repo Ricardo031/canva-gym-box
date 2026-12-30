@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@astrojs/svelte": "^9.1.7",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@lucide/svelte": "^1.96.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "playwright-core": "^1.66.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6",
+    "svelte": "^5.63.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "portable": "astro build && node portable.mjs"
+  },
+  "type": "module"
+}

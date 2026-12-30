@@ -1,0 +1,105 @@
+---
+import Signup from '../Signup.svelte'
+import Benefits from '../Benefits.svelte'
+import Hours from '../Hours.svelte'
+import '../style.css'
+const maps='https://www.google.com/maps/search/?api=1&query=Canva+Gym+Box+Barranquilla+Colombia'
+const sports=['Halterofilia','Kettlebell','Anillas','Cuerda','Dominadas','Llanta']
+---
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canva Gym Box | Entrenamiento funcional</title>
+<meta name="description" content="Compara planes de entrenamiento funcional, consulta los horarios WOD y elige tu ciclo de pago en Canva Gym Box.">
+<link rel="icon" href="/marca.svg">
+
+</head>
+<body id="inicio">
+<header><div class="wrap bar">
+<a class="brand" href="#inicio"><img src="/marca.svg" alt="" width="49" height="48"><span>CANVA<small>GYM BOX</small></span></a>
+<nav id="links"><a href="#inicio" aria-current="location">Inicio</a><a href="#box">El box</a><a href="#planes">Planes</a><a href="#horarios">Horarios WOD</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a></nav>
+<button class="primary" data-start>Inscríbete ↗</button>
+<button id="menu" aria-label="Menú" aria-controls="links" aria-expanded="false"><svg width="24" height="24" stroke="currentColor" stroke-width="2"><path d="M1 5h22M1 12h22M1 19h22"/></svg></button>
+</div></header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Más fuertes<br/><span>juntos.</span></h1>
+    <p>Entrenamiento funcional en Barranquilla. Gana fuerza y resistencia en un equipo que te impulsa.</p>
+    <div class="actions">
+      <a class="btn primary" href="#planes">Ver planes <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      <a class="btn" href="#box">Conoce el box</a>
+    </div>
+  </div>
+  <img class="photo" fetchpriority="high" src="/box.webp" alt="Atletas entrenando con cuerdas de batalla">
+</section>
+<div class="stripe"><div class="wrap sports" aria-label="Disciplinas">{sports.map((sport,i)=><div><figure><img src={'/'+i+'.webp'} alt=""/></figure><span>{sport}</span></div>)}</div></div>
+<section id="box" class="wrap block">
+  <div class="tour">
+    <figure><img loading="lazy" width="1300" height="867" src="/interior.webp" alt="Vista ilustrativa del box con pista, anillas, barras y pesas"/><figcaption>Recreación del espacio inspirada en Canva Gym Box</figcaption></figure>
+    <div>
+      <h2>Dentro del <span>box</span></h2>
+      <p>De la barra a las anillas, cada estación tiene un propósito. Practica levantamientos, trabaja con pesas rusas y combina saltos y cuerdas en la pista.</p>
+      <a href="#horarios" class="text-link">Consulta los horarios WOD ↓</a>
+    </div>
+  </div>
+  <Benefits />
+</section>
+<section id="planes" class="wrap block"><Signup client:load /></section>
+<Hours client:visible />
+<section class="wrap block" id="opiniones">
+  <div class="section-head"><h2>Voces del <span>box</span></h2><a class="text-link" href={maps} target="_blank" rel="noreferrer">Ver reseñas en Google Maps ↗</a></div>
+  <p>Testimonios de ejemplo para esta demostración.</p>
+  <div class="reviews">
+   {[
+    ['Llegué sin saber usar la barra. El coach me enseñó primero el movimiento y después fuimos subiendo el peso.','Laura M.'],
+    ['El turno de las cinco me deja entrenar antes del trabajo. A esa hora ya conozco a medio grupo.','Andrés R.'],
+    ['Los sábados me toca hacer equipo con alguien distinto. Eso me anima a volver, incluso cuando la semana se complica.','Daniela P.']
+   ].map(([quote,name])=><figure><blockquote>{quote}</blockquote><figcaption>{name}</figcaption></figure>)}
+  </div>
+</section>
+<section id="ubicacion">
+  <div class="wrap block visit">
+   <div>
+    <h2>Ven a <span>entrenar</span></h2>
+    <address>Carrera 9G #77-17<br/>Barranquilla, Atlántico</address>
+    <p>Busca la fachada blanca con la franja azul y las siluetas de atletas.</p>
+    <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=Canva+Gym+Box+Barranquilla+Colombia" target="_blank" rel="noreferrer">Cómo llegar ↗</a>
+   </div>
+   <iframe title="Ubicación de Canva Gym Box en Barranquilla" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Canva+Gym+Box+Barranquilla+Colombia&amp;z=16&amp;output=embed"></iframe>
+  </div>
+</section>
+<section class="wrap block" id="preguntas">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Necesito experiencia para empezar?</summary><p>Puedes empezar en cualquier nivel. Cuéntale al coach qué ejercicios conoces para adaptar el peso y las repeticiones.</p></details>
+<details><summary>¿Qué es un WOD?</summary><p>Es el entrenamiento del día (Workout of the Day). Cada sesión combina movimientos de fuerza, técnica y resistencia. En el horario puedes ver el enfoque de cada clase.</p></details>
+<details><summary>¿Cómo funciona el débito automático?</summary><p>El primer pago incluye la matrícula y un ciclo completo. Después se cobra solo el plan cada 15 días, cada mes, cada tres meses o cada año. En esta demo no se genera ningún cargo.</p></details>
+<details><summary>¿Cómo obtengo mi pase de ingreso?</summary><p>Al finalizar la inscripción podrás descargar tu pase QR. Los pases de demostración no permiten entrar al box.</p></details>
+</section>
+</main>
+<footer><div class="wrap bar"><strong>CANVA GYM BOX</strong><a href="#planes">Ver planes</a><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script>
+ const menu=document.querySelector('#menu')!
+ const nav=document.querySelector('nav')!
+ function toggle(open=false){
+   nav.classList.toggle('open',open)
+   menu.setAttribute('aria-expanded',String(open))
+ }
+ menu.addEventListener('click',()=>toggle(!nav.classList.contains('open')))
+ document.addEventListener('click',e=>{if(!menu.contains(e.target as Node)) toggle()})
+ document.addEventListener('keydown',e=>{if(e.key==='Escape') toggle()})
+ function current(){
+   for(const a of nav.querySelectorAll('a')){
+     if(a.hash===(location.hash||'#inicio')) a.setAttribute('aria-current','location')
+     else a.removeAttribute('aria-current')
+   }
+ }
+ window.addEventListener('hashchange',current)
+ current()
+</script>
+</body></html>
+
+
+
